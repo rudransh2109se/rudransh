@@ -1,37 +1,55 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Rudransh Agarwalla | Student, JEE Aspirant & Developer</title>
+  <title>Rudransh Agarwalla | Senior Secondary Student & JEE Aspirant</title>
 
-  <meta name="description" content="Official portfolio of Rudransh Agarwalla, a senior secondary student and JEE aspirant from Guwahati, Assam, interested in mathematics, programming, computer science and technology.">
+  <!-- SEO META TAGS -->
+  <meta name="description"
+    content="Official portfolio of Rudransh Agarwalla, a senior secondary student, JEE aspirant and developer interested in mathematics, physics, programming and computer science.">
 
   <meta name="author" content="Rudransh Agarwalla">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0f2027">
 
-  <meta name="keywords" content="Rudransh Agarwalla, Rudransh, student developer, JEE aspirant, mathematics, programming, RUDI's LAB, Guwahati, web development">
+  <meta name="keywords"
+    content="Rudransh Agarwalla, Rudransh, Senior Secondary Student, JEE Aspirant, Mathematics, Programming, RUDI's LAB, Developer">
 
-  <link rel="canonical" href="https://rudransh2109se.github.io/rudransh/">
+  <link rel="canonical"
+    href="https://rudransh2109se.github.io/rudransh/">
 
-  <!-- Open Graph / Social Sharing -->
+  <!-- OPEN GRAPH -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Rudransh Agarwalla | Student & Developer">
-  <meta property="og:description" content="Explore the academic interests, programming projects and portfolio of Rudransh Agarwalla.">
-  <meta property="og:url" content="https://rudransh2109se.github.io/rudransh/">
-  <meta property="og:image" content="https://rudransh2109se.github.io/rudransh/profile.jpg">
+  <meta property="og:title"
+    content="Rudransh Agarwalla | Senior Secondary Student & JEE Aspirant">
+
+  <meta property="og:description"
+    content="Explore the academic interests, programming projects and portfolio of Rudransh Agarwalla.">
+
+  <meta property="og:url"
+    content="https://rudransh2109se.github.io/rudransh/">
+
+  <meta property="og:image"
+    content="https://rudransh2109se.github.io/rudransh/profile.jpg">
+
   <meta property="og:site_name" content="Rudransh Agarwalla">
 
-  <!-- Twitter / X -->
+  <!-- TWITTER / X -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Rudransh Agarwalla | Student & Developer">
-  <meta name="twitter:description" content="Student, JEE aspirant, mathematics enthusiast and developer.">
-  <meta name="twitter:image" content="https://rudransh2109se.github.io/rudransh/profile.jpg">
+  <meta name="twitter:title"
+    content="Rudransh Agarwalla | Student & JEE Aspirant">
 
-  <!-- Structured Data: Person -->
+  <meta name="twitter:description"
+    content="Senior secondary student, JEE aspirant, mathematics enthusiast and developer.">
+
+  <meta name="twitter:image"
+    content="https://rudransh2109se.github.io/rudransh/profile.jpg">
+
+  <!-- PERSON STRUCTURED DATA -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -39,13 +57,18 @@
     "name": "Rudransh Agarwalla",
     "url": "https://rudransh2109se.github.io/rudransh/",
     "image": "https://rudransh2109se.github.io/rudransh/profile.jpg",
-    "description": "Senior secondary student, JEE aspirant and developer interested in mathematics, programming and computer science.",
+    "description": "Senior secondary student, JEE aspirant and developer interested in mathematics, physics, programming and computer science.",
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "Carmel School, Jorhat"
+    },
     "sameAs": [
       "https://github.com/rudransh2109se",
       "https://linkedin.com/in/rudranshagarwalla"
     ],
     "knowsAbout": [
       "Mathematics",
+      "Physics",
       "Computer Science",
       "Java",
       "Python",
@@ -56,18 +79,21 @@
   }
   </script>
 
-  <!-- Website Structured Data -->
+  <!-- WEBSITE STRUCTURED DATA -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Rudransh Agarwalla",
     "url": "https://rudransh2109se.github.io/rudransh/",
-    "description": "Personal portfolio and project website of Rudransh Agarwalla."
+    "description": "Personal portfolio, academic interests and projects of Rudransh Agarwalla."
   }
   </script>
 
   <style>
+
+    /* ===== GLOBAL ===== */
+
     * {
       box-sizing: border-box;
       margin: 0;
@@ -76,7 +102,12 @@
     }
 
     body {
-      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      background: linear-gradient(
+        135deg,
+        #0f2027,
+        #203a43,
+        #2c5364
+      );
       color: white;
       min-height: 100vh;
       overflow-x: hidden;
@@ -88,18 +119,32 @@
       padding: 60px 20px;
     }
 
-    /* ANIMATIONS */
+    /* ===== ANIMATIONS ===== */
+
     @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(40px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
     @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
     }
 
-    /* HEADER */
+    /* ===== HEADER ===== */
+
     header {
       display: flex;
       flex-direction: column;
@@ -128,6 +173,7 @@
     h1 {
       font-size: 2.8em;
       margin-bottom: 10px;
+      text-align: center;
     }
 
     .subtitle {
@@ -138,7 +184,8 @@
       letter-spacing: 0.5px;
     }
 
-    /* SECTIONS */
+    /* ===== SECTIONS ===== */
+
     section {
       background: #ffffff10;
       border-radius: 14px;
@@ -169,6 +216,7 @@
       margin-bottom: 12px;
       padding-left: 22px;
       position: relative;
+      line-height: 1.6;
     }
 
     li::before {
@@ -178,7 +226,8 @@
       color: #00c6ff;
     }
 
-    /* PROJECT CARDS */
+    /* ===== PROJECT CARDS ===== */
+
     .grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -189,13 +238,18 @@
       background: #ffffff15;
       border-radius: 12px;
       padding: 25px;
-      transition: transform 0.3s ease,
-                  box-shadow 0.3s ease,
-                  background 0.3s ease;
+      transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
     }
 
     .card.featured {
       grid-row: span 2;
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
     }
 
     .card:hover {
@@ -204,11 +258,8 @@
       box-shadow: 0 10px 30px #00000040;
     }
 
-    .card h3 {
-      margin-bottom: 15px;
-    }
+    /* ===== LINKS ===== */
 
-    /* LINKS */
     a {
       color: #00c6ff;
       text-decoration: none;
@@ -218,7 +269,8 @@
       text-decoration: underline;
     }
 
-    /* FOOTER */
+    /* ===== FOOTER ===== */
+
     footer {
       text-align: center;
       margin-top: 50px;
@@ -227,15 +279,25 @@
       animation: fadeIn 2s ease forwards;
     }
 
-    /* MOBILE RESPONSIVENESS */
+    /* ===== MOBILE RESPONSIVENESS ===== */
+
     @media (max-width: 700px) {
+
       .container {
         padding: 35px 15px;
       }
 
+      header {
+        margin-bottom: 45px;
+      }
+
+      .photo {
+        width: 140px;
+        height: 140px;
+      }
+
       h1 {
         font-size: 2em;
-        text-align: center;
       }
 
       .subtitle {
@@ -244,6 +306,10 @@
 
       section {
         padding: 25px 20px;
+      }
+
+      h2 {
+        font-size: 1.4em;
       }
 
       .grid {
@@ -255,13 +321,18 @@
       }
     }
 
+    /* ===== REDUCED MOTION ===== */
+
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
+      *,
+      *::before,
+      *::after {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
       }
     }
+
   </style>
 </head>
 
@@ -269,10 +340,14 @@
 
   <div class="container">
 
-    <!-- HEADER -->
+    <!-- ===== HEADER ===== -->
+
     <header>
+
       <div class="photo">
-        <img src="profile.jpg" alt="Portrait of Rudransh Agarwalla">
+        <img
+          src="profile.jpg"
+          alt="Portrait of Rudransh Agarwalla">
       </div>
 
       <h1>Rudransh Agarwalla</h1>
@@ -280,137 +355,196 @@
       <div class="subtitle">
         <span id="typing"></span>
       </div>
+
     </header>
 
     <main>
 
-      <!-- ABOUT -->
+      <!-- ===== ABOUT ME ===== -->
+
       <section>
+
         <h2>About Me</h2>
 
         <p>
-          I'm Rudransh Agarwalla, a senior secondary student based in
-          Guwahati, Assam, currently preparing to enter Class XII
-          alongside my preparation for the Joint Entrance Examination
-          (JEE).
+          I'm Rudransh Agarwalla, a Senior Secondary Student
+          and JEE aspirant with a strong interest in mathematics,
+          physics, computer science and technology.
+          I completed my schooling up to Class X at
+          Carmel School, Jorhat.
         </p>
 
         <p>
-          I have a strong interest in mathematics, physics,
-          computer science and technology. I enjoy exploring
-          challenging mathematical concepts, developing logical
-          problem-solving skills and understanding how technology
-          can be used to solve real-world problems.
+          I enjoy exploring challenging mathematical concepts,
+          developing logical problem-solving skills and
+          understanding how technology can be used to solve
+          real-world problems.
         </p>
 
         <p>
-          Beyond academics, I enjoy programming, building websites
-          and creating interactive educational tools. My projects
-          reflect my interest in combining theoretical knowledge
-          with practical implementation.
+          Beyond academics, I enjoy programming, building
+          websites and creating interactive educational tools.
+          My projects reflect my interest in combining
+          theoretical knowledge with practical implementation.
         </p>
 
         <p>
-          My long-term aspiration is to pursue engineering and
-          explore the fields of computer science, mathematics
-          and emerging technologies.
+          My long-term aspiration is to pursue engineering
+          and explore the fields of computer science,
+          mathematics and emerging technologies.
         </p>
+
       </section>
 
-      <!-- EDUCATION -->
+      <!-- ===== EDUCATION ===== -->
+
       <section>
+
         <h2>Education & Academic Interests</h2>
 
         <ul>
-          <li>Senior Secondary Education – Class XI, progressing to Class XII</li>
-          <li>Preparing for JEE Main and JEE Advanced</li>
-          <li>Academic interests: Mathematics, Physics and Computer Science</li>
-          <li>Focused on analytical thinking and advanced problem solving</li>
+          <li>Senior Secondary Student</li>
+
+          <li>
+            Completed Class X at Carmel School, Jorhat
+          </li>
+
+          <li>
+            JEE Main and JEE Advanced Aspirant
+          </li>
+
+          <li>
+            Academic Interests: Mathematics, Physics
+            and Computer Science
+          </li>
+
+          <li>
+            Focused on analytical thinking and
+            advanced problem solving
+          </li>
         </ul>
+
       </section>
 
-      <!-- SKILLS -->
+      <!-- ===== SKILLS ===== -->
+
       <section>
+
         <h2>Skills & Interests</h2>
 
         <ul>
           <li>Programming Fundamentals – Java and Python</li>
+
           <li>Problem Solving and Logical Reasoning</li>
+
           <li>Mathematics and Analytical Thinking</li>
-          <li>Web Development – HTML, CSS and JavaScript</li>
+
+          <li>
+            Web Development – HTML, CSS and JavaScript
+          </li>
+
           <li>Interactive Data Visualisation</li>
+
           <li>Technology and Computer Science</li>
         </ul>
+
       </section>
 
-      <!-- PROJECTS -->
+      <!-- ===== PROJECTS ===== -->
+
       <section>
+
         <h2>Projects</h2>
 
         <div class="grid">
 
+          <!-- RUDI'S LAB -->
+
           <div class="card featured">
-            <h3>RUDI's LAB – Interactive Statistics Lab</h3>
+
+            <h3>
+              RUDI's LAB – Interactive Statistics Lab
+            </h3>
 
             <p>
-              An interactive web-based mathematics laboratory
-              originally developed around the ICSE Class X
-              Statistics curriculum.
+              An interactive web-based mathematics
+              laboratory originally developed around
+              the ICSE Class X Statistics curriculum.
             </p>
 
             <p>
-              The platform demonstrates concepts such as Mean,
-              Median, Mode, Ogives and Histograms through
-              interactive tables, mathematical explanations
-              and dynamic graphical visualisations.
+              The platform demonstrates concepts such
+              as Mean, Median, Mode, Ogives and Histograms
+              through interactive tables, mathematical
+              explanations and dynamic graphical
+              visualisations.
             </p>
 
             <p>
-              Features include an interactive Mode Diagram Builder,
-              Ogive curve visualisations, histogram construction
-              guides and a custom Draw Lab for experimentation.
+              Features include an interactive Mode
+              Diagram Builder, Ogive curve visualisations,
+              histogram construction guides and a
+              custom Draw Lab for experimentation.
             </p>
 
             <p>
-              <a href="https://rudransh2109se.github.io/rudilab"
-                 target="_blank"
-                 rel="noopener noreferrer">
+              <a
+                href="https://rudransh2109se.github.io/rudilab"
+                target="_blank"
+                rel="noopener noreferrer">
                 Visit RUDI's LAB →
               </a>
             </p>
+
           </div>
 
+          <!-- MATHEMATICS PROJECT -->
+
           <div class="card">
+
             <h3>Mathematics Exploration Project</h3>
 
             <p>
-              Academic work exploring mathematical concepts,
-              logical reasoning and structured problem-solving
-              through theory and practical examples.
+              Academic work exploring mathematical
+              concepts, logical reasoning and structured
+              problem-solving through theory and
+              practical examples.
             </p>
+
           </div>
 
+          <!-- PROGRAMMING -->
+
           <div class="card">
+
             <h3>Programming Assignments</h3>
 
             <p>
-              Java and Python programming exercises focusing
-              on logic building, loops, arrays, conditionals
-              and algorithmic thinking.
+              Java and Python programming exercises
+              focusing on logic building, loops, arrays,
+              conditionals and algorithmic thinking.
             </p>
+
           </div>
 
+          <!-- ALGORITHMS -->
+
           <div class="card">
+
             <h3>Practice Algorithms</h3>
 
             <p>
-              Implementations of sorting, searching and
-              mathematical algorithms to strengthen
+              Implementations of sorting, searching
+              and mathematical algorithms to strengthen
               computational thinking.
             </p>
+
           </div>
 
+          <!-- FUTURE PROJECTS -->
+
           <div class="card">
+
             <h3>More Projects Coming Soon</h3>
 
             <p>
@@ -418,13 +552,17 @@
               visualisations and programming experiments.
               More projects will be showcased here.
             </p>
+
           </div>
 
         </div>
+
       </section>
 
-      <!-- CONTACT -->
+      <!-- ===== CONTACT ===== -->
+
       <section>
+
         <h2>Contact & Profiles</h2>
 
         <p>
@@ -436,34 +574,44 @@
 
         <p>
           GitHub:
-          <a href="https://github.com/rudransh2109se"
-             target="_blank"
-             rel="noopener noreferrer">
+          <a
+            href="https://github.com/rudransh2109se"
+            target="_blank"
+            rel="noopener noreferrer">
             github.com/rudransh2109se
           </a>
         </p>
 
         <p>
           LinkedIn:
-          <a href="https://linkedin.com/in/rudranshagarwalla"
-             target="_blank"
-             rel="noopener noreferrer">
+          <a
+            href="https://linkedin.com/in/rudranshagarwalla"
+            target="_blank"
+            rel="noopener noreferrer">
             linkedin.com/in/rudranshagarwalla
           </a>
         </p>
+
       </section>
 
     </main>
 
+    <!-- ===== FOOTER ===== -->
+
     <footer>
+
       © 2026 Rudransh Agarwalla — Personal Portfolio
+
     </footer>
 
   </div>
 
-  <!-- TYPING ANIMATION -->
+  <!-- ===== TYPING ANIMATION ===== -->
+
   <script>
+
     const texts = [
+      "Senior Secondary Student",
       "JEE Aspirant",
       "Mathematics Enthusiast",
       "Student Developer",
@@ -476,32 +624,52 @@
     let isDeleting = false;
 
     function typeEffect() {
+
       const element = document.getElementById("typing");
       const currentText = texts[index];
 
       if (!isDeleting) {
-        element.textContent = currentText.substring(0, charIndex + 1);
+
+        element.textContent =
+          currentText.substring(0, charIndex + 1);
+
         charIndex++;
 
         if (charIndex === currentText.length) {
+
           isDeleting = true;
+
           setTimeout(typeEffect, 1300);
+
           return;
         }
+
       } else {
-        element.textContent = currentText.substring(0, charIndex - 1);
+
+        element.textContent =
+          currentText.substring(0, charIndex - 1);
+
         charIndex--;
 
         if (charIndex === 0) {
+
           isDeleting = false;
+
           index = (index + 1) % texts.length;
+
         }
+
       }
 
-      setTimeout(typeEffect, isDeleting ? 55 : 95);
+      setTimeout(
+        typeEffect,
+        isDeleting ? 55 : 95
+      );
+
     }
 
     typeEffect();
+
   </script>
 
 </body>
